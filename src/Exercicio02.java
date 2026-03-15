@@ -1,3 +1,6 @@
+//Nome: Lucas Riazzi Silva Oliveira
+//Matrícula: 1261944618
+
 import java.util.Scanner;
 
 public class Exercicio02 {
